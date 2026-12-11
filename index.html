@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d0a">
+<meta name="description" content="Contagem regressiva para a estreia brasileira de Vingadores: Doutor Destino.">
+<title>Vingadores: Doutor Destino | Contagem regressiva</title>
+<style>
+:root{color-scheme:dark;color:#e9f3e9;background:#080d0a;font-family:system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0}
+main{position:relative;isolation:isolate;display:grid;place-items:center;min-height:100svh;padding:2.5rem 1rem;background:radial-gradient(ellipse at 80% 24%,#203d28,transparent 75%)}
+main::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#080d0a 3%,transparent 78%),linear-gradient(90deg,#080d0a 0%,#080d0ad9 30%,#080d0a48 83%),url('https://cdn.marvel.com/content/2x/avengersdoomsday_lob_crd_03.webp') right 20% / min(72rem,100%) auto no-repeat;opacity:.82}
+section{width:min(100%,68rem);padding:clamp(1rem,6vw,4.5rem) 0}
+p{margin:0}
+.kicker{color:#b4e2b6;font-size:.875rem;letter-spacing:.17em;text-transform:uppercase;font-weight:700}
+h1{margin:1.1rem 0 1.8rem;text-transform:uppercase;font-family:Georgia,serif;line-height:.93;font-size:clamp(2.35rem,8vw,7.7rem);letter-spacing:-.055em;text-shadow:0 4px 35px #070e0a}
+h1 span{display:block;font-family:system-ui,sans-serif;font-size:.29em;letter-spacing:.24em;margin-bottom:.45em;color:#c8dbcb}
+h1 strong{font-weight:700;color:#f0f6ed}
+#status{font-size:1rem;color:#d1e1d1}
+dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.28rem,1.2vw,.8rem);max-width:44rem;margin:.9rem 0 1.4rem}
+.unit{display:flex;flex-direction:column-reverse;gap:.38rem;text-align:center;padding:clamp(.7rem,2.4vw,1.4rem) .1rem;background:linear-gradient(155deg,#1c3226ef,#090f0ceb);border:1px solid #72977d7d;border-top:2px solid #b2e5b7;border-radius:.2rem;box-shadow:0 12px 30px #0005}
+dt{font-size:clamp(.875rem,2vw,1rem);color:#bdd5bf}
+dd{margin:0;font-size:clamp(1.7rem,6.5vw,4.4rem);font-weight:780;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.055em}
+.unit:last-child dd{color:#b5efaa}
+.date{color:#edf7ec;font-weight:650}
+.note{margin-top:.35rem;color:#becfc0;font-size:.875rem}
+a{color:#c8edc7;text-underline-offset:.2em}
+@media(max-width:550px){main::before{background-size:auto,auto,auto 100%;background-position:center,center,62% center;opacity:.54}section{padding-top:5rem}}
+main{align-items:end;min-height:min(57rem,100svh);padding-top:14rem;overflow:hidden}
+main::before{opacity:1;background:linear-gradient(0deg,#080d0a 0%,transparent 65%),linear-gradient(90deg,#080d0a 1%,#080d0ad6 30%,transparent 75%),url(destino.jpg) center top / cover no-repeat}
+section{width:min(100%,76rem);padding:1rem 3vw 2rem}
+h1{font-family:Impact,"Arial Narrow",system-ui,sans-serif;font-weight:950;letter-spacing:-.065em;font-size:clamp(3.6rem,7.4vw,8rem);line-height:.86;margin:.9rem 0 1.6rem}
+h1 strong{font-weight:950;display:block;max-width:7em;background:linear-gradient(#fbfff6,#b0d3ae 60%,#719478);background-clip:text;color:transparent;text-shadow:none}
+h1 span{margin-bottom:.6em;font-size:.24em;color:white}
+.kicker{display:inline-block;background:#ab1524;color:white;padding:.35rem .65rem;letter-spacing:.11em}
+dl{max-width:35rem}
+.unit{border-radius:0;background:#101a14e8;border-top:2px solid #9cbf98}
+aside{width:min(100% - 2rem,72rem);margin:0 auto;padding:2rem 0 3rem;display:flex;align-items:center;gap:1.5rem;border-top:1px solid #3c5143}
+aside img{width:clamp(5rem,13vw,10rem);height:auto}aside h2{margin:0 0 .7rem;font-size:clamp(1.3rem,3vw,2rem)}aside p{color:#bbcdbf;margin:.45rem 0}
+@media(max-width:600px){main{padding-top:clamp(12rem,49vw,18rem);min-height:auto}main::before{background:linear-gradient(0deg,#080d0a 12%,transparent 75%) top / 100% 76vw no-repeat,url(destino.jpg) center top / auto 72vw no-repeat}section{padding:1rem 0 2rem}h1{font-size:clamp(3.2rem,14vw,5.5rem)}}
+</style>
+</head>
+<body>
+<main>
+<section aria-labelledby="title">
+<p class="kicker">Estreia nos cinemas brasileiros</p>
+<h1 id="title"><span>Vingadores</span><strong>Doutor Destino</strong></h1>
+<p id="status" role="status">Contagem regressiva para a estreia</p>
+<dl aria-label="Tempo restante">
+<div class="unit"><dt>Dias</dt><dd id="days">–</dd></div>
+<div class="unit"><dt>Horas</dt><dd id="hours">–</dd></div>
+<div class="unit"><dt>Minutos</dt><dd id="minutes">–</dd></div>
+<div class="unit"><dt>Segundos</dt><dd id="seconds">–</dd></div>
+</dl>
+<p class="date"><time datetime="2026-12-16">16 de dezembro de 2026</time></p>
+<p class="note">Contagem até 00h, horário de Brasília. <a href="https://www.disneyplus.com/pt-br/explore/articles/avengers-doomsday">Data oficial</a></p>
+</section>
+</main>
+<aside aria-label="Sobre o filme"><img loading="lazy" src="poster.webp" alt="Pôster de Vingadores: Doutor Destino"><div><h2>Vingadores: Doomsday</h2><p>Doutor Destino chega aos cinemas em dezembro.</p><a href="https://www.marvel.com/movies/avengers-doomsday">Ver o filme no site da Marvel</a></div></aside>
+<script>
+const premiere = Date.parse('2026-12-16T00:00:00-03:00');
+const digits = ['days', 'hours', 'minutes', 'seconds'].map(id => document.getElementById(id));
+const status = document.getElementById('status');
+
+function refreshCountdown() {
+  const remaining = Math.max(0, Math.ceil((premiere - Date.now()) / 1000));
+  const units = [
+    Math.floor(remaining / 86400),
+    Math.floor(remaining / 3600) % 24,
+    Math.floor(remaining / 60) % 60,
+    remaining % 60
+  ];
+  units.forEach((value, index) => {
+    const formatted = String(value).padStart(2, '0');
+    if (digits[index].textContent !== formatted) digits[index].textContent = formatted;
+  });
+  if (remaining === 0) {
+    status.textContent = 'A data de estreia chegou!';
+    return;
+  }
+  window.setTimeout(refreshCountdown, 250);
+}
+
+refreshCountdown();
+</script>
+</body>
+</html>
